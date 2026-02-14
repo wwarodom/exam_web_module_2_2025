@@ -1,0 +1,109 @@
+{
+  "sports": [
+    {
+      "id": "dddw",
+      "name": "Basketball",
+      "players": {
+        "min": 5,
+        "max": 5
+      },
+      "equipments": [
+        "ball",
+        "hoop",
+        "court"
+      ]
+    },
+    {
+      "id": "sdff",
+      "name": "Tennis",
+      "players": {
+        "min": 1,
+        "max": 2
+      },
+      "equipments": [
+        "racquet",
+        "ball",
+        "net",
+        "court"
+      ]
+    },
+    {
+      "id": "sd2f",
+      "name": "Swim",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "equipments": [
+        "suit",
+        "swim glasses",
+        "pool"
+      ]
+    },
+    {
+      "id": "shxf",
+      "name": "Badminton",
+      "players": {
+        "min": 1,
+        "max": 2
+      },
+      "equipments": [
+        "racquet",
+        "shuttlecock",
+        "net",
+        "court"
+      ]
+    },
+    {
+      "id": "dd1f",
+      "name": "Running",
+      "players": {
+        "min": 1,
+        "max": 1
+      },
+      "equipments": [
+        "Shoe",
+        "Hat",
+        "Gel"
+      ]
+    },
+    {
+      "id": "0db5",
+      "name": "Bowling",
+      "players": {
+        "min": 1,
+        "max": 5
+      },
+      "equipments": [
+        "Ball",
+        "Stadium"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "410e",
+      "name": "Jim Joe",
+      "email": "jim@gmail.com",
+      "password": "1ARVn2Auq2/WAqx2gNrL+q3RNjAzXpUfCXrzkA6d4Xa22yhRLy4AC50E+6UTPoscbo31nbOoq51gvkuXzJ6B2w=="
+    },
+    {
+      "id": "0f6d",
+      "name": "Warodom Werapun",
+      "email": "warodom@werapun.com",
+      "password": "1ARVn2Auq2/WAqx2gNrL+q3RNjAzXpUfCXrzkA6d4Xa22yhRLy4AC50E+6UTPoscbo31nbOoq51gvkuXzJ6B2w=="
+    },
+    {
+      "id": "e5af",
+      "name": "Jack Doeson",
+      "email": "demo@demo.com",
+      "password": "1ARVn2Auq2/WAqx2gNrL+q3RNjAzXpUfCXrzkA6d4Xa22yhRLy4AC50E+6UTPoscbo31nbOoq51gvkuXzJ6B2w=="
+    },
+    {
+      "id": "5082",
+      "name": "demo",
+      "email": "demo@gmail.com",
+      "password": "JsZpzQgUrEDlModSshxKpkUNFileTuwwNWoGqRHCOYOq6+EtXaOO7r/BshO+ZQSY34QZGU1aJsfgpQrxVoU8eQ=="
+    }
+  ]
+}
